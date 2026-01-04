@@ -2,7 +2,7 @@ workflows:
   ios-workflow:
     name: Lingua iOS Build
     max_build_duration: 120
-    instance_type: mac_mini_m1
+    instance_type: mac_mini_m2
     
     environment:
       flutter: stable
@@ -10,8 +10,7 @@ workflows:
       cocoapods: default
       
       vars:
-        BUNDLE_ID: "com.yourname.lingua"
-        APP_NAME: "Lingua"
+        BUNDLE_ID: "com.kylejuntong.lingua"
     
     scripts:
       - name: Get Flutter packages
@@ -24,18 +23,17 @@ workflows:
           pod install
           cd ..
           
-      - name: Flutter build iOS
+      - name: Flutter build iOS (no codesign for testing)
         script: |
-          flutter build ipa --release
+          flutter build ios --release --no-codesign
     
     artifacts:
-      - build/ios/ipa/*.ipa
-      - flutter_drive.log
+      - build/ios/iphoneos/Runner.app
     
     publishing:
       email:
         recipients:
-          - your-email@example.com
+          - kylejuntong7@gmail.com
         notify:
           success: true
           failure: true
