@@ -1,0 +1,83 @@
+name: lingua
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  http: ^1.4.0
+  google_fonts: ^6.0.0
+  flutter_tts: ^3.6.3
+  local_case: ^0.0.4
+  translator: ^1.0.3+1
+  speech_to_text: ^7.3.0
+  video_player: ^2.8.1
+  lottie: ^2.7.0
+  kana_kit: ^2.0.0
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.1
+  permission_handler: ^11.0.1
+  connectivity_plus: ^5.0.0
+
+  # SQLite database support
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0
+
+  # Path utilities for database
+  path: ^1.8.3
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: true 
+  image_path: "assets/images/lingua.png"
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: AlumniSans
+      fonts:
+        - asset: fonts/AlumniSans-Regular.ttf
+        - asset: fonts/AlumniSans-Bold.ttf
+          weight: 700
+        - asset: fonts/AlumniSans-Italic.ttf
+          style: italic
+        - asset: fonts/AlumniSans-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Teachers
+      fonts:
+        - asset: fonts/Teachers-Regular.ttf
+        - asset: fonts/Teachers-Bold.ttf
+          weight: 700
+        - asset: fonts/Teachers-Italic.ttf
+          style: italic
+        - asset: fonts/Teachers-BoldItalic.ttf
+          weight: 700
+          style: italic
+
+  assets:
+    - assets/images/
+    - assets/images/female_avatar.png
+    - assets/images/male_avatar.png
+    - assets/images/logo.png
+    - assets/images/japan.jpg
+    - assets/images/QR.png
+    - assets/videos/
+    - assets/videos/splash.gif
+    - assets/videos/splashhh.mp4
+    - assets/videos/splashhh_720p.mp4
+    - assets/animations/splash.json

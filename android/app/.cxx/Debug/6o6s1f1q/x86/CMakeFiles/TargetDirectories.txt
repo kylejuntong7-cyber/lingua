@@ -1,0 +1,2 @@
+C:/Users/jonas/Documents/Natsu/CCT/MERE1/Outline/app/linguav6/lingua/android/app/.cxx/Debug/6o6s1f1q/x86/CMakeFiles/edit_cache.dir
+C:/Users/jonas/Documents/Natsu/CCT/MERE1/Outline/app/linguav6/lingua/android/app/.cxx/Debug/6o6s1f1q/x86/CMakeFiles/rebuild_cache.dir
